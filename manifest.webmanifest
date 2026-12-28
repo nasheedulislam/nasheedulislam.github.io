@@ -1,0 +1,11 @@
+{
+  "name": "Nasheed Library",
+  "short_name": "Nasheed",
+  "description": "Free and open-source apps for Android and PC by Nasheed.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f2e7",
+  "theme_color": "#f7f2e7",
+  "icons": [{"src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}
